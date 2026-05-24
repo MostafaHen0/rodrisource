@@ -1,0 +1,13 @@
+config.env
+*.session
+*.session-journal
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.env
+rodrigo_db.json
+*.log
+.DS_Store
+Thumbs.db

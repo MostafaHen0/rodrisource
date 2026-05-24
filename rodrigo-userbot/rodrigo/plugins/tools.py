@@ -24,7 +24,7 @@ async def help_cmd(event):
                 "`.del` - حذف رسالة\n`.purge` - حذف كمية رسائل\n"
                 "`.warn` - تحذير\n`.unwarn` - فك تحذير\n`.warns` - شوف التحذيرات\n"
                 "`.setwarnlimit` - حد التحذيرات\n`.adminlist` - قائمة الأدمنز\n"
-                "`.banall` - بان الكل\n`.muteall` - ميوت الكل\n".unmuteall` - فك ميوت الكل\n"
+                "`.banall` - بان الكل\n`.muteall` - ميوت الكل\n`.unmuteall` - فك ميوت الكل\n"
                 "`.report` - بلاغ للأدمنز"
             ),
             "fun": (
