@@ -1,0 +1,11 @@
+telethon>=1.34.0
+python-dotenv>=1.0.0
+psutil>=5.9.0
+aiohttp>=3.9.0
+googletrans==4.0.0rc1
+wikipedia>=1.4.0
+speedtest-cli>=2.1.3
+gtts>=2.5.0
+qrcode[pil]>=7.4.2
+Pillow>=10.0.0
+cryptg>=0.4.0
